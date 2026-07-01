@@ -9,7 +9,7 @@ export default function CtaBand() {
 
   return (
     <section className="relative overflow-hidden px-6 py-28 text-center sm:py-36">
-      <div className="absolute inset-0 -z-10">
+      <div className="absolute inset-0 z-0 bg-ink">
         <img
           src={IMAGES.ctaBand}
           alt="A warm meadow bathed in golden-hour light"
@@ -19,7 +19,7 @@ export default function CtaBand() {
         <div className="absolute inset-0 bg-gradient-to-b from-ink/70 via-ink/55 to-ink/75" />
       </div>
 
-      <Reveal className="mx-auto max-w-2xl">
+      <Reveal className="relative z-10 mx-auto max-w-2xl">
         <p className="font-sans text-xs uppercase tracking-[0.28em] text-clay/90">
           Early access
         </p>

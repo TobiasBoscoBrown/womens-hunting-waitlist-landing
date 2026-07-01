@@ -9,7 +9,7 @@ export default function Hero() {
   return (
     <section className="relative flex min-h-[100svh] w-full flex-col items-center justify-center overflow-hidden px-6 py-24 text-center">
       {/* Full-bleed photograph */}
-      <div className="absolute inset-0 -z-10">
+      <div className="absolute inset-0 z-0 bg-ink">
         <img
           src={IMAGES.hero}
           alt="Golden light through a misty forest at dawn"
@@ -27,7 +27,7 @@ export default function Hero() {
         initial={reduce ? false : { opacity: 0, y: 18 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 1.1, ease: [0.22, 1, 0.36, 1] }}
-        className="mx-auto flex max-w-3xl flex-col items-center"
+        className="relative z-10 mx-auto flex max-w-3xl flex-col items-center"
       >
         {/* Wordmark */}
         <h1 className="font-serif text-4xl font-medium tracking-luxe text-bone sm:text-5xl md:text-6xl">
@@ -63,7 +63,7 @@ export default function Hero() {
       <a
         href="#manifesto"
         aria-label="Scroll to learn more"
-        className="absolute bottom-8 left-1/2 -translate-x-1/2"
+        className="absolute bottom-8 left-1/2 z-10 -translate-x-1/2"
       >
         <span className="flex h-10 w-6 items-start justify-center rounded-full border border-bone/50 p-1.5">
           <span className="h-2 w-1 rounded-full bg-bone/80 animate-scroll-cue" />
